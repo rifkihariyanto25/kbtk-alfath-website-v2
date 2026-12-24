@@ -29,3 +29,7 @@ Open `index.html` in a browser.
 ## Notes
 
 - The version with an admin panel is available in [kbtk-alfath-website](https://github.com/rifkihariyanto25/kbtk-alfath-website).
+
+## License
+
+Copyright (c) 2025 RAFFZ Project. All rights reserved. See [LICENSE](LICENSE). Contact: [Rifki Aditya Hariyanto](https://github.com/rifkihariyanto25).
