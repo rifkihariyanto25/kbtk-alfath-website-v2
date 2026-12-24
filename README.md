@@ -1,31 +1,31 @@
-# Situs Web KB-TK Al Fath Semarang v2
+# KB-TK Al Fath Semarang Website v2
 
-Versi statis situs web profil sekolah KB-TK Islam Al Fath Semarang. Situs ini dapat dijalankan tanpa server PHP maupun basis data.
+A static version of the school profile website for KB-TK Islam Al Fath Semarang, a playgroup and kindergarten. It runs without a PHP server or a database.
 
-## Halaman
+## Pages
 
-- Beranda
-- Program KB dan TK
-- Berita dan pengumuman kegiatan sekolah
-- Galeri
-- Kontak dan lokasi
+- Home
+- Playgroup (KB) and kindergarten (TK) programs
+- School news and activity announcements
+- Gallery
+- Contact and location
 
-## Teknologi
+## Tech Stack
 
 - HTML
 - CSS
 - JavaScript
 - Tailwind CSS
 
-## Cara Menjalankan
+## Getting Started
 
 ```bash
 git clone https://github.com/rifkihariyanto25/kbtkalfathsemarangv2.git
 cd kbtkalfathsemarangv2
 ```
 
-Buka `index.html` melalui peramban.
+Open `index.html` in a browser.
 
-## Catatan
+## Notes
 
-- Versi dengan panel admin tersedia di [kbtkalfathsemarang](https://github.com/rifkihariyanto25/kbtkalfathsemarang).
+- The version with an admin panel is available in [kbtkalfathsemarang](https://github.com/rifkihariyanto25/kbtkalfathsemarang).
