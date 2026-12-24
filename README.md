@@ -20,12 +20,12 @@ A static version of the school profile website for KB-TK Islam Al Fath Semarang,
 ## Getting Started
 
 ```bash
-git clone https://github.com/rifkihariyanto25/kbtkalfathsemarangv2.git
-cd kbtkalfathsemarangv2
+git clone https://github.com/rifkihariyanto25/kbtk-alfath-website-v2.git
+cd kbtk-alfath-website-v2
 ```
 
 Open `index.html` in a browser.
 
 ## Notes
 
-- The version with an admin panel is available in [kbtkalfathsemarang](https://github.com/rifkihariyanto25/kbtkalfathsemarang).
+- The version with an admin panel is available in [kbtk-alfath-website](https://github.com/rifkihariyanto25/kbtk-alfath-website).
